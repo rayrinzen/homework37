@@ -100,7 +100,6 @@ namespace UserProfile {
   }
 
   function generateId(): string {
-    // Генерація випадкового рядка з 12 символів
     return Math.random().toString(36).substring(2, 14);
   }
 
